@@ -1,5 +1,5 @@
 Tier,Name,Type,Use,dmgType,Trait,Range,Damage,Damage Mod,Burden,baseMajor,baseSevere,baseScore,Feature,,,,,,,,,,,,,
-0,Ikonis,Weapon,Primary,,,,,,Two-Handed,,,,"Gain a bonus to your damage rolls equal to your level. +1 damage 3 gears, 2 lenses, 4 aluminum, 1 capacitor",,,,,,,,,,,,,
+1,Ikonis,Weapon,Primary,,,,,,Two-Handed,,,,"Gain a bonus to your damage rolls equal to your level. +1 damage Required to craft: 3 gears, 2 lenses, 4 aluminum, 1 capacitor",,,,,,,,,,,,,
 1,Augment: Force,Weapon,Primary,,,,,,Two-Handed,,,,"+1 damage Required to craft: 3 gears, 2 lenses, 4 aluminum, 1 capacitor'",,,,,,,,,,,,,
 1,Augment: Force 2,Weapon,Primary,,,,,,Two-Handed,,,,"+1 damage Required to craft: 3 gears, 2 lenses, 4 aluminum, 1 capacitor'",,,,,,,,,,,,,
 1,Augment: Guard,Weapon,Primary,,,,,,Two-Handed,,,,"+1 Armor Score 3 , Required to craft: 2 silver, 2 platinum, 3 fuses'",,,,,,,,,,,,,
